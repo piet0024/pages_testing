@@ -1,5 +1,5 @@
 # I am an article
-Do you want to navigate to [HOME](/index)? Lets see if that even works
+Do you want to navigate to [HOME](/)? Lets see if that even works
 
 ## My article
 
