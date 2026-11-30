@@ -8,4 +8,4 @@ This is a nice page. You can do so many things like:
 More content here!
 
 ### Trying to link to another page
-[Link to article](pages_testing/article)
+[Link to article](article)
