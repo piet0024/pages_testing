@@ -6,3 +6,6 @@ This is a nice page. You can do so many things like:
 
 ## This is a sub heading
 More content here!
+
+### Trying to link to another page
+[Link to article](/article)
