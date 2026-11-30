@@ -1,4 +1,4 @@
-theme: jekyll-theme-gcweb
+remote_theme: wet-boew/gcweb-jekyll
 highlighter: rouge
 gist:
   noscript: false
