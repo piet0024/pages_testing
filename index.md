@@ -19,3 +19,9 @@ I did all of this inside GitHub without having to code anything! All you need to
 [Link to article](article)
 
 ### Hello Team!
+Stay tuned for more updates.
+
+Updates include
+- New fonts
+- New images
+- Pizza button
